@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Personal Blog</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <h1>My Creative Space</h1>
+            <nav>
+                <ul>
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">About</a></li>
+                    <li><a href="#" id="theme-toggle">Toggle Dark Mode</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <section id="posts">
+            <!-- Blog Post 1 -->
+            <article class="post">
+                <div class="post-date">October 24, 2023</div>
+                <h2>Starting My Web Dev Journey</h2>
+                <p>Today I decided to build my own blog from scratch. It's an exciting feeling to see code turn into a real website!</p>
+                <button class="like-btn">❤️ Like (<span class="likes">0</span>)</button>
+            </article>
+
+            <!-- Blog Post 2 -->
+            <article class="post">
+                <div class="post-date">October 25, 2023</div>
+                <h2>Why Chrome is Great for Devs</h2>
+                <p>Chrome's Inspect tool makes it so easy to debug CSS and test responsive layouts on the fly.</p>
+                <button class="like-btn">❤️ Like (<span class="likes">0</span>)</button>
+            </article>
+        </section>
+
+        <aside>
+            <h3>About Me</h3>
+            <p>Welcome to my blog! I'm a builder exploring the world of technology.</p>
+            <h3>Subscribe</h3>
+            <input type="email" placeholder="Email address...">
+            <button>Join</button>
+        </aside>
+    </main>
+
+    <footer>
+        <p>&copy; 2023 My Personal Blog. Built with ❤️</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
