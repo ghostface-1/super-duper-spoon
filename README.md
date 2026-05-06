@@ -1,2 +1,2 @@
 # super-duper-spoon
-A comprehensive e-commerce platform designed to streamline the online shopping experience. This application allows customers to browse product catalogs, manage shopping carts in real-time, and complete secure checkouts. Built with a focus on high performance and a responsive user interface to ensure a seamless journey from discovery to purchase.
+A professional personal site and blog designed to showcase creative projects and share technical insights. This platform features a responsive design, a dynamic blogging system with markdown support, and a curated portfolio gallery. Built to provide a seamless reading experience while establishing a strong digital presence and personal brand.
